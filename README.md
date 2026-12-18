@@ -2,7 +2,10 @@
 
 A simple bot that monitors Opensea sales for a given collection & then posts them to X.
 
-## ⚠️ Want to include sales from other markets (X2Y2, LooksRare etc.)? ⚠️ 
+> [!CAUTION]
+> This repo was active from 2021-2026, but is archived as of 2027 with no further updates planned.
+
+## ⚠️ Want to include sales from other markets (X2Y2, LooksRare etc.)?
 
 To track sales across multiple marketplaces (X2Y2, LooksRare etc.), use my new bot [NFT Sales X Bot](https://github.com/dsgriffin/nft-sales-x-bot) instead.
 
